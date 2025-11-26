@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Beautiful Website</title>
+    <style>
+        /* Reset default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header Section */
+        header {
+            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            text-shadow: 2px 2px 8px #000;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-top: 15px;
+            text-shadow: 1px 1px 5px #000;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #ff7e5f;
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #feb47b;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        section:nth-child(even) {
+            background: #f4f4f4;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        section p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>Welcome to My Beautiful Website</h1>
+            <p>Create something amazing with HTML & CSS</p>
+            <a href="#about" class="btn">Learn More</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            This is a clean and modern website created using only HTML and CSS.
+            You can customize it easily and make it your own.
+        </p>
+    </section>
+
+    <section>
+        <h2>Our Services</h2>
+        <p>
+            We provide web design, development, and modern UI/UX solutions to help your business grow online.
+        </p>
+    </section>
+
+    <section>
+        <h2>Contact Us</h2>
+        <p>
+            Email us at <strong>info@example.com</strong> or call <strong>+91 9876543210</strong>
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 My Beautiful Website | All rights reserved</p>
+    </footer>
+
+</body>
+
+</html>

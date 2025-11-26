@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slow Hover Text</title>
+    <style>
+        body {
+            background: #0b1320;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        h2 {
+            font-size: 40px;
+            font-weight: bold;
+            color: white;
+
+        }
+
+        h2 span {
+            display: inline-block;
+            transition: color 0.5s ease;
+            transform: 2.5s;
+        }
+
+        /* Hover effect - har span pe delay */
+        h2:hover span {
+            color: transparent;
+            background: linear-gradient(red, green);
+            background-clip: text;
+            /* color: linear-gradient(180deg, red, yellow); */
+        }
+
+        h2:hover span:nth-child(1) {
+            transition-delay: 0s;
+            transform: scale(1.);
+        }
+
+        h2:hover span:nth-child(2) {
+            transition-delay: 0.1s;
+            transform: scale(1.1);
+        }
+
+        h2:hover span:nth-child(3) {
+            transition-delay: 0.2s;
+            transform: scale(1.1);
+        }
+
+        h2:hover span:nth-child(4) {
+            transition-delay: 0.3s;
+            transform: scale(1.1);
+        }
+
+        h2:hover span:nth-child(5) {
+            transition-delay: 0.4s;
+            transform: scale(1.1);
+        }
+
+        h2:hover span:nth-child(6) {
+            transition-delay: 0.5s;
+            transform: scale(1.1);
+        }
+
+        h2:hover span:nth-child(7) {
+            transition-delay: 0.6s;
+            transform: scale(1.1);
+        }
+
+        h2:hover span:nth-child(8) {
+            transition-delay: 0.7s;
+            transform: scale(1.1);
+        }
+
+        h2:hover span:nth-child(9) {
+            transition-delay: 0.8s;
+            transform: scale(1.1);
+        }
+
+        h2:hover span:nth-child(10) {
+            transition-delay: 0.9s;
+            transform: scale(1.1);
+        }
+
+        /* jitne letters utni delay add karte jao */
+    </style>
+</head>
+
+<body>
+    <h2>
+        <span>W</span><span>o</span><span>r</span><span>d</span><span>P</span><span>r</span><span>e</span><span>s</span><span>s</span>
+        <span> </span>
+        <span>D</span><span>e</span><span>v</span><span>e</span><span>l</span><span>o</span><span>p</span><span>m</span><span>e</span><span>n</span><span>t</span>
+    </h2>
+</body>
+
+</html>

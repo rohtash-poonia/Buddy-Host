@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fly High Consultants</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: url('https://images.unsplash.com/photo-1504196606672-aef5c9cefc92') no-repeat center center/cover;
+            height: 400px;
+            color: white;
+            position: relative;
+            text-align: center;
+        }
+
+        .logo {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 120px;
+        }
+
+        .header-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .header-content h1 {
+            font-size: 36px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        .section {
+            padding: 60px 20px;
+            background: white;
+        }
+
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .about-text {
+            max-width: 500px;
+        }
+
+        .about-text h2 {
+            color: #0077cc;
+        }
+
+        .about-img {
+            max-width: 300px;
+        }
+
+        .button {
+            background-color: #0077cc;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .visa-section {
+            background: #e6e6e6;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .visa-section h2 {
+            margin-bottom: 30px;
+            color: #0077cc;
+        }
+
+        .visa-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .visa-grid img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <img src="https://i.ibb.co/dKtbK7Z/logo-placeholder.png" class="logo" alt="Logo">
+        <div class="header-content">
+            <h1>FLY HIGH CONSULTANTS</h1>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section">
+        <div class="about">
+            <div class="about-text">
+                <h2>About Fly High Consultants</h2>
+                <p>
+                    Fly High Consultants offers coaching, visa support, and expert guidance
+                    for immigration. With partnerships in multiple countries, we help you
+                    reach your international education or career goals.
+                </p>
+                <p><strong>Coaching:</strong> IELTS, PTE, Spoken English</p>
+                <p><strong>Countries:</strong> UK, Canada, Australia, USA</p>
+                <button class="button">Fly High Consultation</button>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a0" width="100%"
+                    alt="Consultant Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Visa Section -->
+    <section class="visa-section">
+        <h2>Visa</h2>
+        <div class="visa-grid">
+            <img src="https://images.unsplash.com/photo-1581091870622-4368b28663c3" alt="UK Visa">
+            <img src="https://images.unsplash.com/photo-1590650046871-1b6c1f73e0c6" alt="Handshake">
+            <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="Consultant">
+            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095" alt="Travelers">
+            <img src="https://images.unsplash.com/photo-1573164574391-e3fa0ebdf9f0" alt="Documents">
+            <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4" alt="Students">
+        </div>
+    </section>
+
+</body>
+
+</html>

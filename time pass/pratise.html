@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Print Page Break Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* Print-specific styles */
+        @media print {
+            h1 {
+                break-before: always;
+                /* Force new page before each h1 */
+            }
+
+            body {
+                margin: 10mm;
+                /* Set printable margin */
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Chapter 1</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin a ante a sem interdum.</p>
+    <p>More text to fill the page and demonstrate page breaks when printing.</p>
+
+    <h1>Chapter 2</h1>
+    <p>Second chapter content starts on a new page when printed.</p>
+
+    <h1>Chapter 3</h1>
+    <p>Third chapter content also starts on a new page.</p>
+
+</body>
+
+</html>
